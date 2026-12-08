@@ -1,4 +1,4 @@
-# PR-checks, Claude-review, auto-merge en bord. Zie flyingwing1994/.github, CHECKS.md.
+# PR-checks, Claude-review (alleen bij `risico`), auto-merge en bord. Zie flyingwing1994/.github, CHECKS.md.
 name: PR
 
 on:
@@ -20,14 +20,8 @@ jobs:
       pull-requests: write
       issues: write
     with:
-      node-version: ""
-      python-version: "3.13"
-      install: pip install -r requirements.txt
-      lint: ""
-      build: python -m compileall -q -x venv .
-      test: ""
-      tests-verplicht: false   # true zodra het testbasis-issue klaar is
-      docker-build: false
+      # Windows-desktopapp, geen server-project: alleen geheimen-scan, risicoregels en YAML-lint.
+      tests-verplicht: false
 
   review:
     needs: [checks]

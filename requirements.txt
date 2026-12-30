@@ -20,7 +20,7 @@ numpy==2.5.4
 oauthlib==4.0.1
 packaging==26.3
 pandas==3.0.6
-pillow==12.3.0
+pillow==13.0.0
 protobuf==7.36.2
 pyarrow==26.0.1
 pyasn1==0.6.5
